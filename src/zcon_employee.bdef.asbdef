@@ -1,0 +1,24 @@
+managed implementation in class zbp_con_employee unique;
+strict ( 2 );
+
+define behavior for zcon_employee //alias <alias_name>
+persistent table zemployeedetails
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+ create;
+  update;
+  delete;
+
+
+  mapping for zcon_employee
+    {
+      sysuuid_x16 = sysuuid_x16;
+      firstname   = firstname;
+      lastname    = lastname;
+      location    = location;
+      address     = address;
+      gender      = gender;
+    }
+}

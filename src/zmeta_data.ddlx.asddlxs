@@ -1,0 +1,54 @@
+@Metadata.layer: #CORE
+annotate entity zcon_employee
+    with 
+{
+   @UI.facet: [{id: 'employeedetails',
+purpose: #STANDARD,
+type: #IDENTIFICATION_REFERENCE,
+label: ''  }]
+
+    
+    @UI: {
+    lineItem:       [ { position: 10, label: 'Employee Id' } ],
+    identification: [ { position: 10, label: 'Employee Id' } ]
+}
+sysuuid_x16;
+
+@UI: {
+    lineItem:       [ { position: 20, label: 'First Name' } ],
+    identification: [ { position: 20, label: 'First Name' } ]
+}
+firstname;
+
+@UI: {
+    lineItem:       [ { position: 30, label: 'Last Name' } ],
+    identification: [ { position: 30, label: 'Last Name' } ]
+}
+lastname;
+
+
+@UI: {
+    lineItem:       [ { position: 50, label: 'Company Location' } ],
+    identification: [ { position: 50, label: 'Comapny Location' } ]
+}
+fullname;
+
+
+@UI: {
+    lineItem:       [ { position: 50, label: 'full name' } ],
+    identification: [ { position: 50, label: 'full name' } ]
+}
+location;
+
+@UI: {
+    lineItem:       [ { position: 60, label: 'Address' } ],
+    identification: [ { position: 60, label: 'Address' } ]
+}
+address;
+
+@UI: {
+    lineItem:       [ { position: 70, label: 'Gender' } ],
+    identification: [ { position: 70, label: 'Gender' } ]
+}
+gender;
+}

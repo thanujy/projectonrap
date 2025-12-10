@@ -1,0 +1,4 @@
+@EndUserText.label: 'definition for employee details'
+define service Zser_defforemployee {
+  expose zcon_employee;
+}
